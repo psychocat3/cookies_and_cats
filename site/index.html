@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cats & Baking - A Perfect Pair</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #FFE5F0 0%, #F3E5FF 50%, #FFFACD 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: rgba(255, 192, 203, 0.3);
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #9B4E96;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            color: #5c0e2863;
+            font-size: 1.2em;
+            font-style: italic;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .section {
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .section h2 {
+            color: #9B4E96;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+
+        .cats-section {
+            border-left: 5px solid #FFB6D9;
+        }
+
+        .baking-section {
+            border-left: 5px solid #FFE5B4;
+        }
+
+        .section p {
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .fun-facts {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .fact-box {
+            background-color: #FFF0F5;
+            padding: 15px;
+            border-radius: 10px;
+            border: 2px solid #FFB6D9;
+        }
+
+        .baking-facts {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .baking-fact-box {
+            background-color: #FFFACD;
+            padding: 15px;
+            border-radius: 10px;
+            border: 2px solid #FFD700;
+        }
+
+        .fact-box h3, .baking-fact-box h3 {
+            color: #9B4E96;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+
+        .fact-box p, .baking-fact-box p {
+            color: #555;
+            font-size: 0.95em;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #9B4E96;
+            margin-top: 40px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .fun-facts, .baking-facts {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🐱 Cats & Baking 🧁</h1>
+        <p class="tagline">Where whiskers meet sweet treats</p>
+    </header>
+
+    <div class="container">
+        <div class="section cats-section">
+            <h2>Cats: The Perfect Companions</h2>
+            <p>
+                Cats are wonderful pets that bring joy, comfort, and entertainment to our lives. 
+                Whether they're purring on your lap, playing with their favorite toys, or simply lounging 
+                in the sun, cats have a special way of making our homes feel complete and cozy.
+            </p>
+            
+            <div class="fun-facts">
+                <div class="fact-box">
+                    <h3>Purring Power</h3>
+                    <p>A cat's purr can have therapeutic benefits for humans, reducing stress and promoting relaxation.</p>
+                </div>
+                <div class="fact-box">
+                    <h3>Love of Heights</h3>
+                    <p>Cats love high places because they provide a sense of security and a perfect spot to observe their domain.</p>
+                </div>
+                <div class="fact-box">
+                    <h3>Superior Hearing</h3>
+                    <p>Cats can hear sounds up to 64 kHz, much higher than humans can perceive!</p>
+                </div>
+                <div class="fact-box">
+                    <h3>Whisker Sensitivity</h3>
+                    <p>Whiskers are incredibly sensitive and help cats navigate their environment with precision.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section baking-section">
+            <h2>Baking: The Art of Creation</h2>
+            <p>
+                Baking is a delightful blend of science and creativity that transforms simple ingredients into 
+                delicious creations. From warm cookies fresh from the oven to intricate pastries, baking brings 
+                comfort and joy to those who enjoy it—and especially to those who get to eat the results!
+            </p>
+            
+            <div class="baking-facts">
+                <div class="baking-fact-box">
+                    <h3>Perfect Chemistry</h3>
+                    <p>Baking is precise science where measurements and timing are crucial to achieving perfect results.</p>
+                </div>
+                <div class="baking-fact-box">
+                    <h3>Ancient Tradition</h3>
+                    <p>Baking has been practiced for thousands of years, bringing people together across cultures.</p>
+                </div>
+                <div class="baking-fact-box">
+                    <h3>Therapeutic Benefits</h3>
+                    <p>The baking process is calming and meditative, making it a wonderful stress-relief activity.</p>
+                </div>
+                <div class="baking-fact-box">
+                    <h3>Endless Creativity</h3>
+                    <p>From classic recipes to innovative flavors, baking offers unlimited opportunities for creativity.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" style="background: linear-gradient(135deg, rgba(255, 192, 203, 0.2), rgba(243, 229, 255, 0.2), rgba(255, 250, 205, 0.2));">
+            <h2 style="text-align: center; color: #9B4E96;">The Perfect Pairing ✨</h2>
+            <p style="text-align: center; font-size: 1.1em;">
+                There's nothing quite like enjoying fresh-baked treats with your feline friend nearby. 
+                Whether your cat is supervising from the kitchen counter or napping peacefully while 
+                the oven works its magic, the combination of cats and baking creates the ultimate 
+                cozy atmosphere. Share your love with your furry friend through warmth, comfort, and 
+                of course, keeping those cookies safely away from curious paws! 🎉
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Made with love for cat lovers and baking enthusiasts everywhere 💕</p>
+    </footer>
+</body>
+</html>
